@@ -1,6 +1,6 @@
 # US case law: the United States Court of Appeals for the Fifth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Fifth Circuit, United States, which global-law reads at `united-states/ca5/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Fifth Circuit, United States, which global-law reads at `united-states/federal/ca5/caselaw/`.
 
 Every published opinion of the United States Court of Appeals for the Fifth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 101,130 decisions from 1891-11-27 to the end of the source.
